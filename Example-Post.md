@@ -8,7 +8,7 @@ layout: post
 title: Relentless optimism
 author: Chan Jun Shern
 date: 2010-10-30
-tags: philosophical, psychology, motivational
+tags: philosophical psychology motivational
 silhouette: /img/sil1.jpg
 background: /img/bg1.jpg
 summary: In psychology class, they teach you about self-fulfilling prophecies. The part they usually leave out? You can use it as a tool.
@@ -47,7 +47,6 @@ _It becomes a prophecy._
 Exactly! In the face of everyone trying to place different labels on you, you have to choose which labels you want to believe in. Because that belief ultimately turns into actions, which turns into results. 
 
 That's why if I have a choice of which prophecies I want to believe in, I choose to be relentlessly optimistic.
-
 ```
 
 ## Example Output
