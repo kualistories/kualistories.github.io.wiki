@@ -26,6 +26,8 @@ tags:
 silhouette: /img/[CHANGE_THIS].jpg
 background: /img/[CHANGE_THIS].jpg
 summary: 
+chunk-origin:
+editors-note: 
 ---
 ```
 
